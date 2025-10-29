@@ -1,0 +1,12 @@
+init
+add
+commit
+status
+remote
+push
+version
+ master is branch
+cd c:
+cd gits
+git init
+git branch 
